@@ -1,0 +1,11 @@
+{
+  "DONT_FOLLOW_BACK": {
+    "total": 2,
+    "list": [
+      { "username": "sample_user_1", "full_name": "Sample User One", "id": "1234567890" },
+      { "username": "sample_user_2", "full_name": "Sample User Two", "id": "9876543210" }
+    ]
+  }
+}
+
+

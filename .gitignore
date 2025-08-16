@@ -1,0 +1,25 @@
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+.vscode/
+.idea/
+
+# local secrets
+**/appsettings.local.json
+
+# local outputs
+out/
+data/samples/out/**
+!data/samples/out/.gitkeep
+
+# sample/input data
+data/samples/in/**/*.json
+!data/samples/in/dont_follow_me_back.json
+
+# Ignore Visual Studio cache
+.vs/
+*.vsidx
+
